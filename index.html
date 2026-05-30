@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Atelier Furniture | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Manrope:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">Atelier Furniture</a>
+      <button class="icon-button" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="cart-link">Cart <span class="cart-count" id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Modern Living, Crafted Quietly</p>
+          <h1>Furniture with gallery-grade calm and purposeful comfort.</h1>
+          <p class="lead">Explore sculpted silhouettes, tactile materials, and a palette designed for serene interiors.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="shop.html">Shop Collection</a>
+            <a class="btn ghost" href="about.html">Our Studio</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="hero-card">
+            <p class="label">New Arrival</p>
+            <h3>Slate Arc Lounge</h3>
+            <p>Polished ash with charcoal upholstery.</p>
+            <a class="link" href="product.html?id=104">View details</a>
+          </div>
+          <div class="hero-grad"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Pieces</h2>
+          <a class="link" href="shop.html">View all</a>
+        </div>
+        <div class="product-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container features">
+        <div>
+          <h3>Material-driven design</h3>
+          <p>Every piece balances natural grains with matte metal accents.</p>
+        </div>
+        <div>
+          <h3>Modular comfort</h3>
+          <p>Compact proportions with flexible layouts for modern spaces.</p>
+        </div>
+        <div>
+          <h3>Quiet craftsmanship</h3>
+          <p>Finished by hand, tuned for durable everyday living.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container newsletter">
+        <div>
+          <h2>Studio Notes</h2>
+          <p>Monthly drops, styling tips, and private previews.</p>
+        </div>
+        <form class="form" id="newsletter-form">
+          <input type="email" name="email" placeholder="Email address" required />
+          <button class="btn primary" type="submit">Subscribe</button>
+          <p class="form-message" id="newsletter-message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Atelier Furniture</h4>
+        <p>Design-forward pieces for calm, intentional spaces.</p>
+      </div>
+      <div>
+        <h5>Visit</h5>
+        <p>XYZ 123, ABC Road, City 000000</p>
+      </div>
+      <div>
+        <h5>Hours</h5>
+        <p>Mon-Sat: 10am-8pm</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

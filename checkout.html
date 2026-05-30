@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Atelier Furniture | Checkout</title>
+  <meta name="description" content="Complete your Atelier Furniture order securely. Fill in your shipping details and payment information to place your order." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="checkout">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">Atelier Furniture</a>
+      <button class="icon-button" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="cart-link">Cart <span class="cart-count" id="cart-count">0</span></a>
+        <a href="orders.html">Orders</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Almost there</p>
+            <h1>Checkout</h1>
+          </div>
+          <a href="cart.html" class="link">← Back to cart</a>
+        </div>
+
+
+        <!-- Checkout Layout -->
+        <div class="checkout-layout" id="checkout-layout">
+          <!-- Left: Form -->
+          <form class="checkout-form" id="checkout-form" novalidate method="POST">
+
+            <!-- Section 1: Contact -->
+            <div class="checkout-section">
+              <div class="checkout-section-header">
+                <span class="checkout-step-badge">1</span>
+                <h2>Contact Information</h2>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="co-first-name">First Name <span class="required">*</span></label>
+                  <input type="text" id="co-first-name" name="firstName" placeholder="John" autocomplete="given-name" />
+                  <span class="field-error" id="err-firstName"></span>
+                </div>
+                <div class="field">
+                  <label for="co-last-name">Last Name <span class="required">*</span></label>
+                  <input type="text" id="co-last-name" name="lastName" placeholder="Doe" autocomplete="family-name" />
+                  <span class="field-error" id="err-lastName"></span>
+                </div>
+                <div class="field field--full">
+                  <label for="co-email">Email Address <span class="required">*</span></label>
+                  <input type="email" id="co-email" name="email" placeholder="john.doe@example.com" autocomplete="email" />
+                  <span class="field-error" id="err-email"></span>
+                </div>
+                <div class="field field--full">
+                  <label for="co-phone">Phone Number <span class="required">*</span></label>
+                  <input type="tel" id="co-phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" />
+                  <span class="field-error" id="err-phone"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 2: Shipping -->
+            <div class="checkout-section">
+              <div class="checkout-section-header">
+                <span class="checkout-step-badge">2</span>
+                <h2>Shipping Address</h2>
+              </div>
+              <div class="form-grid">
+                <div class="field field--full">
+                  <label for="co-address">Street Address <span class="required">*</span></label>
+                  <input type="text" id="co-address" name="address" placeholder="12, Elm Street, Apt 3B" autocomplete="street-address" />
+                  <span class="field-error" id="err-address"></span>
+                </div>
+                <div class="field">
+                  <label for="co-city">City <span class="required">*</span></label>
+                  <input type="text" id="co-city" name="city" placeholder="Mumbai" autocomplete="address-level2" />
+                  <span class="field-error" id="err-city"></span>
+                </div>
+                <div class="field">
+                  <label for="co-state">State <span class="required">*</span></label>
+                  <select id="co-state" name="state" autocomplete="address-level1">
+                    <option value="">Select state</option>
+                    <option>Andhra Pradesh</option>
+                    <option>Delhi</option>
+                    <option>Gujarat</option>
+                    <option>Karnataka</option>
+                    <option>Kerala</option>
+                    <option>Madhya Pradesh</option>
+                    <option>Maharashtra</option>
+                    <option>Punjab</option>
+                    <option>Rajasthan</option>
+                    <option>Tamil Nadu</option>
+                    <option>Telangana</option>
+                    <option>Uttar Pradesh</option>
+                    <option>West Bengal</option>
+                    <option>Other</option>
+                  </select>
+                  <span class="field-error" id="err-state"></span>
+                </div>
+                <div class="field">
+                  <label for="co-pincode">PIN Code <span class="required">*</span></label>
+                  <input type="text" id="co-pincode" name="pincode" placeholder="400001" autocomplete="postal-code" maxlength="6" />
+                  <span class="field-error" id="err-pincode"></span>
+                </div>
+                <div class="field">
+                  <label for="co-country">Country</label>
+                  <input type="text" id="co-country" name="country" value="India" readonly />
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 3: Payment -->
+            <div class="checkout-section">
+              <div class="checkout-section-header">
+                <span class="checkout-step-badge">3</span>
+                <h2>Payment Details</h2>
+              </div>
+              <div class="payment-methods">
+                <label class="payment-option" id="pay-card-label">
+                  <input type="radio" name="paymentMethod" value="card" id="pay-card" checked />
+                  <span class="payment-option-body">
+                    <span class="payment-option-title">Credit / Debit Card</span>
+                  </span>
+                </label>
+                <label class="payment-option" id="pay-upi-label">
+                  <input type="radio" name="paymentMethod" value="upi" id="pay-upi" />
+                  <span class="payment-option-body">
+                    <span class="payment-option-title">UPI</span>
+                  </span>
+                </label>
+                <label class="payment-option" id="pay-cod-label">
+                  <input type="radio" name="paymentMethod" value="cod" id="pay-cod" />
+                  <span class="payment-option-body">
+                    <span class="payment-option-title">Cash on Delivery</span>
+                  </span>
+                </label>
+              </div>
+
+              <!-- Card Fields -->
+              <div class="form-grid payment-card-fields" id="card-fields">
+                <div class="field field--full">
+                  <label for="co-card-name">Name on Card <span class="required">*</span></label>
+                  <input type="text" id="co-card-name" name="cardName" placeholder="JOHN DOE" autocomplete="cc-name" />
+                  <span class="field-error" id="err-cardName"></span>
+                </div>
+                <div class="field field--full">
+                  <label for="co-card-number">Card Number <span class="required">*</span></label>
+                  <input type="text" id="co-card-number" name="cardNumber" placeholder="1234 5678 9012 3456" autocomplete="cc-number" maxlength="19" />
+                  <span class="field-error" id="err-cardNumber"></span>
+                </div>
+                <div class="field">
+                  <label for="co-card-expiry">Expiry (MM/YY) <span class="required">*</span></label>
+                  <input type="text" id="co-card-expiry" name="cardExpiry" placeholder="08/28" maxlength="5" autocomplete="cc-exp" />
+                  <span class="field-error" id="err-cardExpiry"></span>
+                </div>
+                <div class="field">
+                  <label for="co-card-cvv">CVV <span class="required">*</span></label>
+                  <input type="password" id="co-card-cvv" name="cardCvv" placeholder="•••" maxlength="4" autocomplete="cc-csc" />
+                  <span class="field-error" id="err-cardCvv"></span>
+                </div>
+              </div>
+
+              <!-- UPI Field -->
+              <div class="form-grid payment-upi-fields" id="upi-fields" style="display:none;">
+                <div class="field field--full">
+                  <label for="co-upi-id">UPI ID <span class="required">*</span></label>
+                  <input type="text" id="co-upi-id" name="upiId" placeholder="yourname@upi" />
+                  <span class="field-error" id="err-upiId"></span>
+                </div>
+              </div>
+
+              <!-- COD Notice -->
+              <div class="cod-notice" id="cod-notice" style="display:none;">
+                <p>Pay when your order arrives at your doorstep. A nominal COD fee of ₹99 will be added.</p>
+              </div>
+            </div>
+
+            <!-- Terms & Submit -->
+            <div class="checkout-section checkout-section--submit">
+              <label class="terms-check" id="terms-label">
+                <input type="checkbox" id="co-terms" name="terms" />
+                <span>I agree to the <a href="#" class="link">Terms & Conditions</a> and <a href="#" class="link">Privacy Policy</a>.</span>
+              </label>
+              <span class="field-error" id="err-terms"></span>
+              <button class="btn primary checkout-submit" type="submit" id="place-order-btn">
+                Place Order
+              </button>
+            </div>
+          </form>
+
+          <!-- Right: Order Summary -->
+          <aside class="checkout-order-summary" id="checkout-order-summary">
+            <h3>Order Summary</h3>
+            <div id="summary-items" class="summary-items"></div>
+            <div class="summary-totals" id="summary-totals"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Atelier Furniture</h4>
+        <p>Design-forward pieces for calm, intentional spaces.</p>
+      </div>
+      <div>
+        <h5>Returns</h5>
+        <p>30-day returns and white glove delivery.</p>
+      </div>
+      <div>
+        <h5>Need help?</h5>
+        <p>support@atelierfurniture.in</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Order Placed Popup -->
+  <div class="order-popup" id="order-popup" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+    <div class="order-popup-card">
+      <button class="order-popup-close" id="popup-close" aria-label="Close order confirmation">×</button>
+      <div class="order-popup-confetti" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="order-popup-icon">✓</div>
+      <h2 id="popup-title">Order Placed! 🎉</h2>
+      <p class="lead">Your order has been confirmed and is being processed.</p>
+      <p class="muted" id="popup-order-id"></p>
+      <div class="order-popup-actions">
+        <a href="orders.html" class="btn primary" id="view-orders-btn">View My Orders</a>
+        <a href="shop.html" class="btn ghost">Continue Shopping</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
